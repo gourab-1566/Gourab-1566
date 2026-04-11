@@ -25,13 +25,19 @@
 ![GitHub Streak](https://streak-stats.demolab.com?user=gourab-1566&theme=tokyonight)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=gourab-1566&theme=shadow_blue&no-frame=false&no-bg=false&margin-w=4)
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=gourab-1566&theme=radical&no-frame=true&no-bg=true&margin-w=10&row=1" />
+</p>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=gourab-1566&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 🔝 Top Contributed Repo
+
+<p align="center">
+<img src="https://github-contributor-stats.vercel.app/api?username=gourab-1566&limit=5&theme=radical&combine_all_yearly_contributions=true" />
+</p>
 
 ---
 [![](https://visitcount.itsvg.in/api?id=gourab-1566&icon=0&color=3)](https://visitcount.itsvg.in)
