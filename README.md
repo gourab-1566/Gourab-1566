@@ -36,9 +36,7 @@
 ## 🔝 Top Contributions
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=gourab-1566&theme=dark&hide_border=true" />
+<img src="https://github-contributor-stats.vercel.app/api?username=gourab-1566&limit=5&theme=radical&combine_all_yearly_contributions=true" />
 </p>
----
-[![](https://visitcount.itsvg.in/api?id=gourab-1566&icon=0&color=3)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
