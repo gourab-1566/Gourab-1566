@@ -27,7 +27,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=gourab-1566&theme=onedark&no-frame=true&margin-w=8&cache_seconds=86400" />
+<img src="https://github-profile-trophy.vercel.app/?username=gourab-1566&theme=flat&no-frame=true&margin-w=10" />
 </p>
 
 ### ✍️ Random Dev Quote
@@ -36,9 +36,8 @@
 ## 🔝 Top Contributions
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=gourab-1566&theme=onedark&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=gourab-1566&theme=dark&hide_border=true" />
 </p>
-
 ---
 [![](https://visitcount.itsvg.in/api?id=gourab-1566&icon=0&color=3)](https://visitcount.itsvg.in)
 
