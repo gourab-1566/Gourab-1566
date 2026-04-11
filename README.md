@@ -27,16 +27,16 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=gourab-1566&theme=radical&no-frame=true&no-bg=true&margin-w=10&row=1" />
+<img src="https://github-profile-trophy.vercel.app/?username=gourab-1566&theme=onedark&no-frame=true&margin-w=8&cache_seconds=86400" />
 </p>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-## 🔝 Top Contributed Repo
+## 🔝 Top Contributions
 
 <p align="center">
-<img src="https://github-contributor-stats.vercel.app/api?username=gourab-1566&limit=5&theme=radical&combine_all_yearly_contributions=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=gourab-1566&theme=onedark&hide_border=true" />
 </p>
 
 ---
